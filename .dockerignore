@@ -1,0 +1,9 @@
+.env
+.venv/
+venv/
+__pycache__/
+.git/
+rdf-files.tar.bz2
+top_books.json
+*serviceAccount*.json
+scripts/

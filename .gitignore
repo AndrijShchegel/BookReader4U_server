@@ -1,0 +1,10 @@
+*serviceAccount*.json
+.venv/
+venv/
+rdf-files.tar.bz2
+top_books.json
+__pycache__/
+*.pyc
+.env
+secrets/
+
